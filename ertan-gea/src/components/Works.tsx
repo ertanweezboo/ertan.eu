@@ -15,7 +15,7 @@ interface Work {
 
 const worksData: Record<string, Work[]> = {
   en: [
-    { id: 'fuelspy', title: 'FuelSpy', category: 'Fuel & EV Station Finder', description: 'A comprehensive real-time fuel price and EV charging station finder for the UK.', color: '#0284c7', link: 'https://www.fuelspy.uk/', image: '/images/fuelspy.png' },
+    { id: 'fuelspy', title: 'FuelSpy', category: 'Fuel & EV Station Finder', description: 'A comprehensive real-time fuel price and EV charging station finder for the UK.', color: '#0284c7', link: 'https://fuelspy.hi-d40.workers.dev/', image: '/images/fuelspy.png' },
     { id: 'degerim', title: 'degerim.com', category: 'AI-Powered Asset Valuation', description: 'A comprehensive AI-driven career and asset valuation platform for the Turkish market.', color: '#C45C1A', link: 'https://degerim.com', image: '/images/degerim.png' },
     { id: 'radio-free', title: 'RadioFree', category: 'Cross-platform Streaming App', description: 'A modern streaming platform dedicated to Balkan music and global radio stations.', color: '#E11D48', link: 'https://radio-free.com/', image: '/images/radiofree.png' },
     { id: 'chalga-party', title: 'ChalgaParty', category: 'Web Application', description: 'A modern platform to discover and share local events like music, dance, and festivals.', color: '#FD7E14', link: 'https://www.chalgaparty.com/', image: '/images/chalga.jpg' },
@@ -25,7 +25,7 @@ const worksData: Record<string, Work[]> = {
     { id: 'medicus', title: 'MEDICUS Staufen', category: 'Medical Platform', description: 'A specialized career platform connecting Turkish healthcare professionals with German opportunities.', color: '#0D9488', link: 'https://medicus-turkey.vercel.app/', image: '/images/medicus_turkey.jpg' },
   ],
   tr: [
-    { id: 'fuelspy', title: 'FuelSpy', category: 'Yakıt & EV Şarj İstasyonu Bulucu', description: 'Birleşik Krallık genelinde gerçek zamanlı akaryakıt fiyatlarını takip eden kapsamlı platform.', color: '#0284c7', link: 'https://www.fuelspy.uk/', image: '/images/fuelspy.png' },
+    { id: 'fuelspy', title: 'FuelSpy', category: 'Yakıt & EV Şarj İstasyonu Bulucu', description: 'Birleşik Krallık genelinde gerçek zamanlı akaryakıt fiyatlarını takip eden kapsamlı platform.', color: '#0284c7', link: 'https://fuelspy.hi-d40.workers.dev/', image: '/images/fuelspy.png' },
     { id: 'degerim', title: 'degerim.com', category: 'AI Destekli Varlık Değerleme', description: 'Türkiye pazarı için geliştirilmiş, yapay zeka destekli kapsamlı varlık değerleme platformu.', color: '#C45C1A', link: 'https://degerim.com', image: '/images/degerim.png' },
     { id: 'radio-free', title: 'RadioFree', category: 'Çok Platformlu Yayın Uygulaması', description: 'Balkan müziğine odaklanan modern bir yayın platformu.', color: '#E11D48', link: 'https://radio-free.com/', image: '/images/radiofree.png' },
     { id: 'chalga-party', title: 'ChalgaParty', category: 'Web Uygulaması', description: 'Müzik, dans ve festival odaklı yerel etkinlikleri keşfetme platformu.', color: '#FD7E14', link: 'https://www.chalgaparty.com/tr', image: '/images/chalga.jpg' },

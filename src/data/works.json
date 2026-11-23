@@ -8,7 +8,7 @@
             "role": "Product Owner and Developer",
             "timeline": "2026 - Present",
             "techStack": "Next.js, TypeScript, Drizzle ORM, Turso (SQLite), Leaflet Maps, PWA, Next-Intl",
-            "link": "https://www.fuelspy.uk/",
+            "link": "https://fuelspy.hi-d40.workers.dev/",
             "image": "/images/fuelspy.png",
             "color": "#0284c7"
         },
@@ -106,7 +106,7 @@
             "role": "Ürün Sahibi ve Geliştirici",
             "timeline": "2025 - Günümüz",
             "techStack": "Next.js, TypeScript, Drizzle ORM, Turso (SQLite), Leaflet Maps, PWA, Next-Intl",
-            "link": "https://www.fuelspy.uk/",
+            "link": "https://fuelspy.hi-d40.workers.dev/",
             "image": "/images/fuelspy.png",
             "color": "#0284c7"
         },
